@@ -1,0 +1,171 @@
+html{
+    font-size:62.5%;
+}
+
+   
+body{
+    background:url(bloombg.jpg);
+    background-repeat:no-repeat;
+    background-size:cover;
+   background-position: center;
+   background-attachment: fixed;
+   overflow: hidden;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 60%;
+     height:50rem;  
+    background-image:linear-gradient(to right, #8B000090, #8B000070);
+     
+margin:0 auto ;
+    border-radius: 10px;
+    font-family: "source sans 3", sans-serif;
+    max-width: 900px;
+    
+   
+   
+}
+
+  h1{
+      color:white;
+      margin-top: 3rem;
+      font-size:3rem;
+      font-family: "source sans 3", sans-serif;
+  }
+   
+
+input{
+     width:90%; 
+    display:flex;
+     height:5rem; 
+   
+   
+}
+label{
+    color:white;
+    width:90%;
+ margin-top:1rem; 
+    font-size:2rem;
+}
+button{
+    background-color: black;
+    color:white;
+    width:90%;
+     margin:0 2rem; 
+    height:5rem;
+    
+
+    border:0;
+    font-size:2rem;
+}
+hr{
+    width:90%;
+    margin-top: 1rem;
+
+   
+}
+a:link,a:visited{
+    
+    
+   
+    padding-left:55%;
+    font-size:1.5rem;
+    text-decoration:none;
+    color:black;
+    padding-top:0.1rem;
+}
+   
+ 
+ 
+::placeholder{
+    font-size:2rem;
+    padding-left:1rem;
+}
+
+
+
+img{
+    height:10rem;
+    width: 10rem;
+     margin: 0 45%;
+
+    
+    
+
+}
+.su{
+    display: flex;
+
+    flex-direction: column;
+    align-items: center;
+}
+
+.main{
+      
+    max-width: 570px;
+    margin:7rem auto 0;
+    width: 90%;
+    display: flex; 
+    flex-direction: column;
+    align-items: center;
+    justify-content: center; 
+    max-height: 500px;
+    height:50rem;
+
+
+ 
+}
+     
+    
+   @media(max-width:62.5rem){
+    html{
+           font-size:50%;
+           /* 16 x 50% = 8px */
+       }
+   
+        
+     .main{
+            margin-top: 25rem;
+     }   
+      
+     a:link,a:visited{
+   
+        padding-left: 17rem;
+
+           }
+           
+    
+    
+   
+   
+   }
+
+
+   @media(max-width:37.5rem){
+       html{
+              font-size:37.5%;
+               /* 16px x 37.5% = 6px */
+          }
+   
+    
+        
+               a:link,a:visited{
+   
+            padding-left: 13rem;
+   
+               }
+               h1{
+
+                padding-left: 2rem;
+               }
+               .container{
+
+                           height:100rem;
+                            width: 30rem;
+               }
+      }
